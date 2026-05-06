@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Belize Holidays</title>
+
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>🇧🇿 Belize Holidays</h1>
+  </header>
+
+  <main>
+
+    <!-- BUTTONS -->
+    <div class="btn-bar">
+      <button onclick="load('occasions')">Occasions</button>
+      <button onclick="load('today')">Today</button>
+      <button onclick="load('next')">Next Holiday</button>
+      <button onclick="load('current')">This Month</button>
+      <button onclick="load('nextMonth')">Next Month</button>
+      <button onclick="load('days')">Days</button>
+      <button onclick="load('year')">Year</button>
+    </div>
+
+    <!-- SINGLE OUTPUT BOX -->
+    <div id="app" class="card">
+      <p>Click a button to load data</p>
+    </div>
+
+  </main>
+
+</body>
+</html>
